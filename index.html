@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmazinGrace - Beauty Fashion world</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">AG</div>
+                    <h1>AmazinGrace</h1>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#shop" class="nav-link">Shop</a>
+                    <a href="#" class="nav-link">Collections</a>
+                    <a href="#" class="nav-link">About</a>
+                    <a href="#" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Icons -->
+                <div class="header-icons">
+                    <button class="icon-btn" aria-label="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                    <button class="icon-btn cart-btn" aria-label="Cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM15 19c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"></path>
+                            <path d="M3 3h2l.4 2M7 17h10l4-10H5.4"></path>
+                        </svg>
+                        <span class="cart-count">3</span>
+                    </button>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                        <span class="menu-bar"></span>
+                        <span class="menu-bar"></span>
+                        <span class="menu-bar"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#">Collections</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-badge">NEW SEASON COLLECTION</p>
+            <h2 class="hero-title">Timeless Style.<br>Modern Edge.</h2>
+            <p class="hero-subtitle">Discover premium fashion that blends comfort with contemporary design.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">Shop Now</a>
+                <a href="#" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section id="shop" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-badge">FEATURED</span>
+                    <h2 class="section-title">Our Best Sellers</h2>
+                </div>
+                <a href="#" class="view-all">View All Products →</a>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/id/1015/600/800" alt="Minimal Oversized Tee">
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Minimal Oversized Tee</h3>
+                        <p class="product-desc">Soft cotton • Unisex fit</p>
+                        <div class="product-price-action">
+                            <span class="product-price">£99,99</span>
+                            <button class="btn btn-primary btn-sm shop-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/id/106/600/800" alt="Relaxed Chino Pants">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Relaxed Chino Pants</h3>
+                        <p class="product-desc">Premium twill • Straight fit</p>
+                        <div class="product-price-action">
+                            <span class="product-price">£89,99</span>
+                            <button class="btn btn-primary btn-sm shop-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/id/201/600/800" alt="Leather Crossbody Bag">
+                        <span class="product-badge bestseller">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Crossbody Bag</h3>
+                        <p class="product-desc">Genuine leather • Adjustable</p>
+                        <div class="product-price-action">
+                            <span class="product-price">£125,99</span>
+                            <button class="btn btn-primary btn-sm shop-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://picsum.photos/id/251/600/800" alt="Classic Sneakers">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Low-Top Sneakers</h3>
+                        <p class="product-desc">Premium suede • Comfort fit</p>
+                        <div class="product-price-action">
+                            <span class="product-price">£68,99</span>
+                            <button class="btn btn-primary btn-sm shop-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">AG</div>
+                        <span>AmazinGrace</span>
+                    </div>
+                    <p class="footer-text">Premium everyday fashion that feels as good as it looks.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p class="footer-text">Stay updated with our latest drops.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address" class="newsletter-input">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AmazinGrace . All rights reserved.</p>
+                <p class="made-with">Made with clean &amp; well-commented code</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileBtn.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                mobileBtn.classList.remove('active');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Demo alert for Shop Now buttons
+        document.querySelectorAll('.shop-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                alert('Product added to cart! (Demo)');
+            });
+        });
+    </script>
+</body>
+</html>
